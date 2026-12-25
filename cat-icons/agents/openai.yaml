@@ -1,0 +1,4 @@
+interface:
+  display_name: "猫谱图标"
+  short_description: "绘制校园猫谱风格的 SVG 入口图标，比较构图并检查小尺寸效果"
+  default_prompt: "用 $cat-icons 为猫乐园的猫咪连连看画一个同系列 SVG 图标，先看两种构图和卡片尺寸预览。"
